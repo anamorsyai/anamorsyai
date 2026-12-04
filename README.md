@@ -10,7 +10,7 @@ I find vulnerabilities the way they're actually exploited, and I build the autom
 
 - **Web security reviews for small businesses** — manual testing, written report, fix plan. 20 documented vulnerability reports across 11 vendors, 4 paid and fixed. Full portfolio: [security-portfolio](https://github.com/anamorsyai/security-portfolio)
 - **WhatsApp AI bots & business automation** — n8n + WhatsApp Cloud API + Gemini/GPT, Arabic-first. Live-style demo: [whatsapp-ai-store-bot](https://github.com/anamorsyai/whatsapp-ai-store-bot)
-- **Security writeups & learning** — [writeups](https://github.com/anamorsyai/writeups) (curated real disclosed reports) and [bugbounty-writeup-study-lab](https://github.com/anamorsyai/bugbounty-writeup-study-lab) (evidence-based curriculum from real payouts)
+- **Security writeups & learning** — [writeups](https://github.com/anamorsyai/writeups) (curated library of real disclosed reports) and [bugbounty-writeup-study-lab](https://github.com/anamorsyai/bugbounty-writeup-study-lab) (evidence-based curriculum from real payouts)
 
 ## Public projects
 
@@ -18,9 +18,8 @@ I find vulnerabilities the way they're actually exploited, and I build the autom
 |---|---|
 | [security-portfolio](https://github.com/anamorsyai/security-portfolio) | Documented bug bounty reports, PoCs, labs and publications |
 | [whatsapp-ai-store-bot](https://github.com/anamorsyai/whatsapp-ai-store-bot) | Arabic WhatsApp AI store assistant demo (n8n + Cloud API + LLM) |
-| [writeups](https://github.com/anamorsyai/writeups) | Hand-picked bug bounty & web security writeups library |
+| [writeups](https://github.com/anamorsyai/writeups) | Curated read-only library of real disclosed bug bounty writeups |
 | [bugbounty-writeup-study-lab](https://github.com/anamorsyai/bugbounty-writeup-study-lab) | Evidence-based curriculum from real disclosed writeups + lab |
-| [and-code](https://github.com/anamorsyai/and-code) | Native Android GUI for running AI coding agents on-device |
 | [alpai](https://github.com/anamorsyai/alpai) | Android AI agent client with chat and local terminal |
 | [rig-portable](https://github.com/anamorsyai/rig-portable) | Portable bug-bounty hunting rig installer (sanitized public build) |
 
